@@ -1,0 +1,42 @@
+{
+  "name": "realtimetaskprocessingsystem",
+  "version": "1.0.0",
+  "description": "Backend System where users can submit tasks, track progress, and handle retries and failures.",
+  "keywords": [
+    "backend"
+  ],
+  "homepage": "https://github.com/Asharalikhan4/Real-Time-Task-Processing-System#readme",
+  "bugs": {
+    "url": "https://github.com/Asharalikhan4/Real-Time-Task-Processing-System/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Asharalikhan4/Real-Time-Task-Processing-System.git"
+  },
+  "license": "ISC",
+  "author": "Ashar Ali Khan",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "bullmq": "^5.78.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "ioredis": "^5.11.0",
+    "socket.io": "^4.8.3",
+    "uuid": "^14.0.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.9.1",
+    "@types/uuid": "^10.0.0",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
